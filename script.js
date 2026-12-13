@@ -1,39 +1,33 @@
 const artisans = [
     {
         name: "Ramesh",
-        location: "Channapatna",
-        experience: "15 years",
-        craft: "Wooden spinning tops"
+        work: "Traditional Wooden Toy Maker",
+        location: "Channapatna"
     },
     {
         name: "Suresh",
-        location: "Channapatna",
-        experience: "10 years",
-        craft: "Wooden dolls"
+        work: "Handcrafted Wooden Toys",
+        location: "Channapatna"
     },
     {
         name: "Lakshmi",
-        location: "Channapatna",
-        experience: "12 years",
-        craft: "Educational wooden toys"
+        work: "Traditional Toy Artist",
+        location: "Channapatna"
     }
 ];
 
 const artisanList = document.getElementById("artisan-list");
 
-artisans.forEach(artisan => {
-    artisanList.innerHTML += `
-        <div class="card">
-            <h3>${artisan.name}</h3>
-            <p>Location: ${artisan.location}</p>
-            <p>Experience: ${artisan.experience}</p>
-            <p>Speciality: ${artisan.craft}</p>
-            <button onclick="contactArtisan('${artisan.name}')">
-                Contact Artisan
-            </button>
-        </div>
-    `;
-});
+artisanList.innerHTML = artisans.map(artisan => `
+    <div class="card">
+        <h3>${artisan.name}</h3>
+        <p>${artisan.work}</p>
+        <p>${artisan.location}</p>
+        <button onclick="contactArtisan('${artisan.name}')">
+            Contact
+        </button>
+    </div>
+`).join("");
 
 function contactArtisan(name) {
     alert("You selected artisan: " + name);
