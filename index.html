@@ -65,6 +65,25 @@
         <button onclick="showRegistration()">
             Register as an Artisan
         </button>
+        <div id="artisan-form" style="display:none;">
+
+    <h2>Artisan Registration</h2>
+
+    <form onsubmit="submitRegistration(event)">
+
+        <input type="text" id="name" placeholder="Your Name" required>
+
+        <input type="tel" id="phone" placeholder="Phone Number" required>
+
+        <input type="text" id="location" placeholder="Your Location" required>
+
+        <input type="text" id="toy" placeholder="Type of Toys" required>
+
+        <button type="submit">Submit Registration</button>
+
+    </form>
+
+</div>
     </section>
 
     <footer>

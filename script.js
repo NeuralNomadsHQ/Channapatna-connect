@@ -34,14 +34,15 @@ function contactArtisan(name) {
 }
 
 function showRegistration() {
-    let name = prompt("Enter your name:");
-    let phone = prompt("Enter your phone number:");
-    let location = prompt("Enter your location:");
-    let toy = prompt("What toys do you make?");
+    document.getElementById("artisan-form").style.display = "block";
+}
 
-    if (name && phone && location && toy) {
-        alert("Registration submitted successfully! Welcome " + name);
-    } else {
-        alert("Please enter all details.");
-    }
+function submitRegistration(event) {
+    event.preventDefault();
+
+    let name = document.getElementById("name").value;
+
+    alert("Registration successful! Welcome " + name);
+
+    document.getElementById("artisan-form").reset();
 }
