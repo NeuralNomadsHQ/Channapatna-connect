@@ -34,5 +34,14 @@ function contactArtisan(name) {
 }
 
 function showRegistration() {
-    alert("Artisan registration coming soon!");
+    let name = prompt("Enter your name:");
+    let phone = prompt("Enter your phone number:");
+    let location = prompt("Enter your location:");
+    let toy = prompt("What toys do you make?");
+
+    if (name && phone && location && toy) {
+        alert("Registration submitted successfully! Welcome " + name);
+    } else {
+        alert("Please enter all details.");
+    }
 }
