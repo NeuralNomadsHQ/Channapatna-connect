@@ -2,29 +2,34 @@ const artisans = [
     {
         name: "Ramesh",
         work: "Traditional Wooden Toy Maker",
-        location: "Channapatna"
+        location: "Channapatna",
+        image: "ramesh.jpg"
     },
     {
         name: "Suresh",
         work: "Handcrafted Wooden Toys",
-        location: "Channapatna"
+        location: "Channapatna",
+        image: "suresh.jpg"
     },
     {
         name: "Lakshmi",
         work: "Traditional Toy Artist",
-        location: "Channapatna"
+        location: "Channapatna",
+        image: "lakshmi.jpg"
     }
 ];
 
-const artisanList = document.getElementById("artisan-list");
-
 artisanList.innerHTML = artisans.map(artisan => `
     <div class="card">
+        <img src="${artisan.image}" alt="${artisan.name}">
         <h3>${artisan.name}</h3>
         <p>${artisan.work}</p>
         <p>${artisan.location}</p>
         <button onclick="contactArtisan('${artisan.name}')">
             Contact
+        </button>
+    </div>
+`).join("");
         </button>
     </div>
 `).join("");
