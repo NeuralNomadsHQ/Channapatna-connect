@@ -129,22 +129,32 @@ section h2 {
     background: #f7ecdc;
 }
 
-.cards {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 30px;
-    margin-top: 35px;
+.card {
+    background: #fffaf2;
+    padding: 35px 25px;
+    border-radius: 16px;
+    width: 280px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(80, 50, 25, 0.12);
+    border: 1px solid #e5d2b8;
+    transition: 0.3s ease;
 }
 
-.card {
-    background: #fffdf8;
-    padding: 35px 25px;
-    border-radius: 12px;
-    width: 280px;
-    box-shadow: 0 5px 20px rgba(80,50,25,0.09);
-    transition: 0.3s;
-    border: 1px solid #ead8c2;
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 30px rgba(80, 50, 25, 0.2);
+}
+
+.card h3 {
+    color: #75452c;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #6b5747;
+    font-size: 16px;
+    margin-bottom: 12px;
 }
 
 .card:hover {
